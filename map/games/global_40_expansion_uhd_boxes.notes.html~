@@ -1279,11 +1279,22 @@ You will need to fight the battle in edit if the NC TF is at risk of being disba
 https://www.axisandallies.org/forums/assets/uploads/files/1773854024256-36.g40-atomic-bomb-expansion.pdf<br><br>
 Rules are Player Enforced. This includes movement and Air Base, Hvy Bomber requirements. Damage is also done via edit and combat must be fought in edit to enforce the defend at 1 first round of battle.<br><br>
 Use edit to inflict the required Infrastructure/Facilities damage.<br><br>When attacking triplea will ask you if you want to continue. Reply yes.<br><br>
+<b>UPDATE</b> Bombing works correctly now. Triplea will allow you to purchase the next level Research Level even if previous ones are damaged. Player Enforced not to.<br><br>
 Currently Moscow, London and Eastern US, as well as Tokyo, Berlin and W Germany are the only Territories where Mushroom clouds will appear. They are for visual purposes only.<br><br>
 <b>39. Total Victory</b><br><br>
 Rules are Player Enforced.<br><br>
 Explained in detail here <br><br>
 https://www.axisandallies.org/forums/assets/uploads/files/1779811527413-35.g40-total-victory-expansion.pdf<br><br>
+<b>40. National Objective & Bonus Expansion</b><br><br>
+Adds<br>
+"Germans Control And Occupy Malta Crete Cyprus"<br>
+"Soviets 5PU Novosibirsk Bonus"<br>
+"Japan 5PU Midway and Wake Bonus"<br>
+"Allies Control And Occupy Malta Sardinia Sicily"<br>
+"Allies Control And Occupy Crete Malta Cyprus"<br><br>
+Explained in detail here <br><br>
+https://www.axisandallies.org/forums/assets/uploads/files/1796812772078-27.national-objective-amp-bonus-expansion.pdf<br><br>
+On by default in Game Options.<br><br>
 <b>Unofficial SBR Option</b><br>
 <br>
 This is independent of the Captain and Company's Awesome House Rules, thus "Unofficial". :) 
@@ -1379,6 +1390,16 @@ There are additional Player Enforced rules in the original Game Notes below.
 Thanks to General Zod, wc_sumpton, hepps, redrum, The Dog and others for xml help. Also Thanks to Joe Pants, hepps, Veqryn, Frostion, ebbe, Black Elk, VictoryFirst, GenerationKill and others for Unit image help. Thanks to the triplea devs for making it possible. Thanks to VictoryFirst for pointing out map connections and playtesting. Thanks to Panzerstahl-Helm for playtesting.<br>
 <br>
 Change Log UHD Boxes:
+<br>
+<br>Version 2.65<br> 12/26/26 
+<br>
+Add Bonus Objectives. <br>
+Fix Atomic Research Centers Bombing and Repairing.
+<br>Version 2.64<br> 11/14/26 
+<br>
+Fix Undrg Factorys Not Repairing Damage. <br>
+Add All Units to Minus 1 Defense First Round of A-Bomb Attack ( Double Check as some May have been Missed ) .<br>
+Fix German Atomic Levels Showing in the Purchase Window After Already Purchased.
 <br>
 <br>Version 2.63<br> 9/25/26 
 <br>
