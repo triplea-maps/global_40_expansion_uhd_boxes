@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE game SYSTEM "game.dtd">
 <game>
-  <info name="Global 40 Expansion UHD Boxes" version="2.63"/>
+  <info name="Global 40 Expansion UHD Boxes" version="2.653"/>
   <loader javaClass="games.strategy.triplea.TripleA"/>
   <triplea minimumVersion="1.8"/>
   <diceSides value="6"/>
@@ -4169,6 +4169,46 @@
       <cost resource="PUs" quantity="1"/>
       <result resourceOrUnit="factory_major" quantity="1"/>
     </repairRule>
+    <repairRule name="repairUndrgroundFctry">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="UndrgroundFctry" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairHvy_Undg_2">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="Hvy_Undg_2" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairHvy_Undg_1">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="Hvy_Undg_1" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairUndergroundMinr">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="UndergroundMinr" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairRusUndrGrndMinr">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="RusUndrGrndMinr" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairRus_Hvy_Undg_1">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="Rus_Hvy_Undg_1" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairAtomicLevel1">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="AtomicLevel1" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairAtomicLevel2">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="AtomicLevel2" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairAtomicLevel3">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="AtomicLevel3" quantity="1"/>
+    </repairRule>
+    <repairRule name="repairAtomicLevel4">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="AtomicLevel4" quantity="1"/>
+    </repairRule>
     <repairRule name="repairAtomicProductionFacility">
       <cost resource="PUs" quantity="1"/>
       <result resourceOrUnit="AtomicProductionFacility" quantity="1"/>
@@ -4176,6 +4216,30 @@
     <repairRule name="repairFactory_MajorIndustrialTechnology">
       <cost resource="PUs" quantity="1"/>
       <result resourceOrUnit="factory_major" quantity="2"/>
+    </repairRule>
+    <repairRule name="repairUndrgroundFctryIndustrialTechnology">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="UndrgroundFctry" quantity="2"/>
+    </repairRule>
+    <repairRule name="repairHvy_Undg_2IndustrialTechnology">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="Hvy_Undg_2" quantity="2"/>
+    </repairRule>
+    <repairRule name="repairHvy_Undg_1IndustrialTechnology">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="Hvy_Undg_1" quantity="2"/>
+    </repairRule>
+    <repairRule name="repairUndergroundMinrIndustrialTechnology">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="UndergroundMinr" quantity="2"/>
+    </repairRule>
+    <repairRule name="repairRusUndrGrndMinrIndustrialTechnology">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="RusUndrGrndMinr" quantity="2"/>
+    </repairRule>
+    <repairRule name="repairRus_Hvy_Undg_1IndustrialTechnology">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="Rus_Hvy_Undg_1" quantity="2"/>
     </repairRule>
     <repairRule name="repairFactory_Upgrade">
       <cost resource="PUs" quantity="1"/>
@@ -4220,6 +4284,16 @@
       <repairRules name="repairRus_Hvy_Ind_1"/>
       <repairRules name="repairHvy_Ind_2"/>
       <repairRules name="repairFactory_Major"/>
+      <repairRules name="repairUndrgroundFctry"/>
+      <repairRules name="repairHvy_Undg_2"/>
+      <repairRules name="repairHvy_Undg_1"/>
+      <repairRules name="repairUndergroundMinr"/>
+      <repairRules name="repairRusUndrGrndMinr"/>
+      <repairRules name="repairRus_Hvy_Undg_1"/>
+      <repairRules name="repairAtomicLevel1"/>
+      <repairRules name="repairAtomicLevel2"/>
+      <repairRules name="repairAtomicLevel3"/>
+      <repairRules name="repairAtomicLevel4"/>
       <repairRules name="repairAtomicProductionFacility"/>
       <repairRules name="repairFactory_Upgrade"/>
       <repairRules name="repairAirfield"/>
@@ -4234,6 +4308,9 @@
       <repairRules name="repairRus_Hvy_Ind_1IndustrialTechnology"/>
       <repairRules name="repairHvy_Ind_2IndustrialTechnology"/>
       <repairRules name="repairFactory_MajorIndustrialTechnology"/>
+      <repairRules name="repairUndrgroundFctryIndustrialTechnology"/>
+      <repairRules name="repairUndergroundMinrIndustrialTechnology"/>
+      <repairRules name="repairRusUndrGrndMinrIndustrialTechnology"/>
       <repairRules name="repairFactory_UpgradeIndustrialTechnology"/>
       <repairRules name="repairAirfieldIndustrialTechnology"/>
       <repairRules name="repairAirfield_HvyIndustrialTechnology"/>
@@ -9471,7 +9548,7 @@
       <option name="isInfrastructure" value="true"/>
       <option name="isAAforBombingThisUnitOnly" value="true"/>
       <option name="canBeDamaged" value="true"/>
-      <option name="maxDamage" value="20"/>
+      <option name="maxDamage" value="10"/>
       <option name="movement" value="0"/>
       <option name="attack" value="0"/>
       <option name="defense" value="0"/>
@@ -9479,7 +9556,6 @@
       <option name="constructionType" value="Atomic14"/>
       <option name="constructionsPerTerrPerTypePerTurn" value="1"/>
       <option name="maxConstructionsPerTypePerTerr" value="1"/>
-      <option name="consumesUnits" value="1:AtomicLevel1"/>
       <option name="maxBuiltPerPlayer" value="1"/>
       <option name="unitPlacementOnlyAllowedIn" value="Eastern United States:Germany"/>
     </attachment>
@@ -9488,7 +9564,7 @@
       <option name="isInfrastructure" value="true"/>
       <option name="isAAforBombingThisUnitOnly" value="true"/>
       <option name="canBeDamaged" value="true"/>
-      <option name="maxDamage" value="30"/>
+      <option name="maxDamage" value="10"/>
       <option name="movement" value="0"/>
       <option name="attack" value="0"/>
       <option name="defense" value="0"/>
@@ -9496,7 +9572,6 @@
       <option name="constructionType" value="Atomic21"/>
       <option name="constructionsPerTerrPerTypePerTurn" value="1"/>
       <option name="maxConstructionsPerTypePerTerr" value="1"/>
-      <option name="consumesUnits" value="1:AtomicLevel2"/>
       <option name="maxBuiltPerPlayer" value="1"/>
       <option name="unitPlacementOnlyAllowedIn" value="Eastern United States:Germany"/>
     </attachment>
@@ -9505,7 +9580,7 @@
       <option name="isInfrastructure" value="true"/>
       <option name="isAAforBombingThisUnitOnly" value="true"/>
       <option name="canBeDamaged" value="true"/>
-      <option name="maxDamage" value="40"/>
+      <option name="maxDamage" value="10"/>
       <option name="movement" value="0"/>
       <option name="attack" value="0"/>
       <option name="defense" value="0"/>
@@ -9513,7 +9588,6 @@
       <option name="constructionType" value="Atomic28"/>
       <option name="constructionsPerTerrPerTypePerTurn" value="1"/>
       <option name="maxConstructionsPerTypePerTerr" value="1"/>
-      <option name="consumesUnits" value="1:AtomicLevel3"/>
       <option name="maxBuiltPerPlayer" value="1"/>
       <option name="unitPlacementOnlyAllowedIn" value="Eastern United States:Germany"/>
     </attachment>
@@ -9526,6 +9600,9 @@
       <option name="constructionType" value="Atomic35"/>
       <option name="constructionsPerTerrPerTypePerTurn" value="1"/>
       <option name="maxConstructionsPerTypePerTerr" value="1"/>
+      <option name="consumesUnits" value="1:AtomicLevel1"/>
+      <option name="consumesUnits" value="1:AtomicLevel2"/>
+      <option name="consumesUnits" value="1:AtomicLevel3"/>
       <option name="consumesUnits" value="1:AtomicLevel4"/>
       <option name="maxBuiltPerPlayer" value="1"/>
       <option name="unitPlacementOnlyAllowedIn" value="Eastern United States:Germany"/>
@@ -13137,23 +13214,13 @@
     
     <!-- Support Attachments -->
     <attachment name="supportAttachmentABomb" attachTo="ABomb" javaClass="games.strategy.triplea.attachments.UnitSupportAttachment" type="unitType">
-      <option name="unitType" value="infantry:waffen_infantry:Waffen_Oberst:Waffen_Oberst_2:Panzer_General:Panzer_General3:elite:german_para:Waffen_Para:Waffen_Arty:WaffenPioneer:WaffenPioneerAttack:artillery:SP_Artillery:SP_ArtilleryAA:Waffen_ArtyAA:Waffen_ArtyNoAA:mech_infantry:Panzer_Grndrs:WaffenPnzrGrndr:ElitePanzer:armour:waffen_PG:waffen_PG_Active:waffen_panzer:WaffenPnzrJagerFS2:WaffenPnzrJagerFS:WaffenPnzrJager:aaGun:German_Engineer:German_EngineerAttack:DesertGeneral:DesertGeneral2:DesertGeneral3:DesertGeneralA2D3:DesertGeneralA2D4:Japan_Engineer:Japan_EngineerAttack:japanese_para:italian_para:Me_262:King_Tiger:Tiger_Damaged:Waffen_Hvy_Tank:Waffen_HvyTnk_Dmgd:German_Hvy_Bmbr:Waffen_Oberst_3:Waffen_Oberst_4:Waffen_Oberst_5:Elitewaffen_panzer:PanzerJager:PanzerJagerFS:PanzerJagerFS2:artilleryPG:Waffen_ArtyPG:fighter:GfighterAF:Me_262AF:fighterAF:GAirCommander:GAirCommanderFtr:GAirCommanderTac:GAirCommanderMe_262:LuftwaffeAce:tactical_bomber:Gtactical_bomberAF:tactical_bomberAF:bomber:Volkssturm"/>
+      <option name="unitType" value="infantry:waffen_infantry:Waffen_Oberst:Waffen_Oberst_2:Panzer_General:Panzer_General3:elite:german_para:Waffen_Para:Waffen_Arty:WaffenPioneer:WaffenPioneerAttack:artillery:SP_Artillery:SP_ArtilleryAA:Waffen_ArtyAA:Waffen_ArtyNoAA:mech_infantry:Panzer_Grndrs:WaffenPnzrGrndr:ElitePanzer:armour:waffen_PG:waffen_PG_Active:waffen_panzer:WaffenPnzrJagerFS2:WaffenPnzrJagerFS:WaffenPnzrJager:aaGun:German_Engineer:German_EngineerAttack:DesertGeneral:DesertGeneral2:DesertGeneral3:DesertGeneralA2D3:DesertGeneralA2D4:Japan_Engineer:Japan_EngineerAttack:japanese_para:italian_para:Me_262:King_Tiger:Tiger_Damaged:Waffen_Hvy_Tank:Waffen_HvyTnk_Dmgd:German_Hvy_Bmbr:Waffen_Oberst_3:Waffen_Oberst_4:Waffen_Oberst_5:Elitewaffen_panzer:PanzerJager:PanzerJagerFS:PanzerJagerFS2:artilleryPG:Waffen_ArtyPG:fighter:GfighterAF:Me_262AF:fighterAF:GAirCommander:GAirCommanderFtr:GAirCommanderTac:GAirCommanderMe_262:LuftwaffeAce:tactical_bomber:Gtactical_bomberAF:tactical_bomberAF:bomber:Volkssturm:guard_infantry:commando:marine:commandoA1:marineA1:USATankDestroyerFS:USATankDestroyerFS2:USATankDestroyer:TankDestroyerFS:TankDestroyerFS2:TankDestroyer:russian_para:usa_para:uk_para:Russian_Engineer:USA_Engineer:UK_Engineer:Russian_EngineerAttack:USA_EngineerAttack:UK_EngineerAttack:Army_Conscript:SP_ArtilleryUSSR:SP_ArtilleryUSA:ArmoredInfantry:usa_armour:Eliteusa_armour:uk_armour:Tank_General:USA_TankGeneral:USA_DesertGeneral:USA_DesertGeneral2:USA_DesertGeneral3:USA_DesertGeneralA2D3:USA_DesertGeneralA2D4:UK_TankGeneral:UK_DesertGeneral:UK_DesertGeneral2:UK_DesertGeneral3:Tank_General3:USATankGeneral3:UKTankGeneral3:FighterAceUSA:usa_fighter:usa_fighterAF:uk_fighter:usa_tactical_bomber:usa_tactical_bomberAF:usa_tactical_bomberTG:uk_tactical_bomber:USAbomber:uk_tactical_bomberTG:tactical_bomberTG:AirCommander:AirCommanderFtr:AirCommanderTac:Soviet_Commisar:Soviet_Commisar_1:Soviet_Commisar_2:Soviet_Commisar_3:Soviet_Commisar_A2D3:Soviet_Commisar_4:Soviet_Partisan:USA_Hvy_Bomber:UK_Hvy_Bomber"/>
       <option name="faction" value="enemy"/>
       <option name="side" value="offence"/>
       <option name="dice" value="strength"/>
       <option name="bonus" value="-1"/>
       <option name="number" value="999"/>
       <option name="bonusType" value="ABomb"/>
-      <option name="players" value="Germans:Russians:Americans:British:French:Italians:Japanese:Chinese:ANZAC:French:Dutch"/>
-    </attachment>
-    <attachment name="supportAttachmentA_Bomb" attachTo="A_Bomb" javaClass="games.strategy.triplea.attachments.UnitSupportAttachment" type="unitType">
-      <option name="unitType" value="infantry:guard_infantry:commando:marine:commandoA1:marineA1:elite:USATankDestroyerFS:USATankDestroyerFS2:USATankDestroyer:TankDestroyerFS:TankDestroyerFS2:TankDestroyer:russian_para:usa_para:uk_para:Russian_Engineer:USA_Engineer:UK_Engineer:Russian_EngineerAttack:USA_EngineerAttack:UK_EngineerAttack:Army_Conscript:artillery:SP_ArtilleryUSSR:SP_ArtilleryUSA:ArmoredInfantry:mech_infantry:armour:usa_armour:Eliteusa_armour:uk_armour:Tank_General:USA_TankGeneral:USA_DesertGeneral:USA_DesertGeneral2:USA_DesertGeneral3:USA_DesertGeneralA2D3:USA_DesertGeneralA2D4:UK_TankGeneral:UK_DesertGeneral:UK_DesertGeneral2:UK_DesertGeneral3:Tank_General3:USATankGeneral3:UKTankGeneral3:FighterAceUSA:usa_fighter:usa_fighterAF:uk_fighter:fighterAF:usa_tactical_bomber:usa_tactical_bomberAF:usa_tactical_bomberTG:uk_tactical_bomber:USAbomber:uk_tactical_bomberTG:tactical_bomberTG:fighter:fighterAF:tactical_bomber:tactical_bomberAF:bomber:AirCommander:AirCommanderFtr:AirCommanderTac:Soviet_Commisar:Soviet_Commisar_1:Soviet_Commisar_2:Soviet_Commisar_3:Soviet_Commisar_A2D3:Soviet_Commisar_4:Soviet_Partisan:USA_Hvy_Bomber:UK_Hvy_Bomber"/>
-      <option name="faction" value="enemy"/>
-      <option name="side" value="offence"/>
-      <option name="dice" value="strength"/>
-      <option name="bonus" value="-1"/>
-      <option name="number" value="999"/>
-      <option name="bonusType" value="A_Bomb"/>
       <option name="players" value="Germans:Russians:Americans:British:French:Italians:Japanese:Chinese:ANZAC:French:Dutch"/>
     </attachment>
     <attachment name="supportAttachmentInfantryAndMechInf" attachTo="artillery" javaClass="games.strategy.triplea.attachments.UnitSupportAttachment" type="unitType">
@@ -17047,6 +17114,14 @@
       <!-- any land unit includes aaGuns but does not include 'facilities' -->
       <option name="unitPresence" value="German_Engineer2" count="2"/>
     </attachment>
+
+    <attachment name="conditionAttachment_GermansControlMaltaCreteCyprus" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="directOwnershipTerritories" value="Malta:Crete:Cyprus" count="3"/>
+    </attachment>
+    <attachment name="conditionAttachment_GermansMaltaCreteCyprusUnitPresence" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="directPresenceTerritories" value="Malta:Crete:Cyprus" count="3"/>
+      <option name="unitPresence" value="infantry:waffen_infantry:Waffen_Oberst:Waffen_Oberst_2:Panzer_General:Panzer_General3:elite:german_para:Waffen_Para:Waffen_Arty:WaffenPioneer:WaffenPioneerAttack:artillery:SP_Artillery:Waffen_ArtyAA:Waffen_ArtyNoAA:mech_infantry:Panzer_Grndrs:WaffenPnzrGrndr:ElitePanzer:armour:waffen_PG:waffen_PG_Active:Elitewaffen_panzer:waffen_panzer:King_Tiger:Tiger_Damaged:Waffen_Hvy_Tank:Waffen_HvyTnk_Dmgd:DesertGeneral:DesertGeneral2:DesertGeneral3:DesertGeneralA2D3:DesertGeneralA2D4:German_Engineer:German_EngineerAttack:DAK:1stWaffenArmy:1stWaffenPnzrArmy:2ndWaffenArmy:3rdWaffenArmy:4thWaffenArmy:1stPanzerArmy:2ndPanzerArmy:3rdPanzerArmy:WaffenPnzrJagerFS2:WaffenPnzrJagerFS:PanzerJagerFS:fighter:GfighterAF:Gtactical_bomberAF:GAirCommander:GAirCommanderFtr:GAirCommanderMe_262:Me_262AF:GAirCommanderTac:LuftwaffeAce:bomber:tactical_bomber:German_Hvy_Bmbr" count="1"/>
+    </attachment>
     
     <attachment name="conditionAttachment_Germans_4_unit_presence" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="directPresenceTerritories" value="Egypt" count="1"/>
@@ -17363,6 +17438,33 @@
       <option name="gameProperty" value="Atomic Bomb"/>
       <option name="invert" value="true"/>
     </attachment>
+    <attachment name="GermansMaltaCreteCyprus" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Germans Control And Occupy Malta Crete Cyprus"/>
+    </attachment>
+    <attachment name="GermansMaltaCreteCyprusInvert" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Germans Control And Occupy Malta Crete Cyprus"/>
+      <option name="invert" value="true"/>
+    </attachment>
+    <attachment name="Soviets5PU_NovosibirskBonus" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Soviets 5PU Novosibirsk Bonus"/>
+    </attachment>
+    <attachment name="Soviets5PU_NovosibirskBonusInvert" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Soviets 5PU Novosibirsk Bonus"/>
+      <option name="invert" value="true"/>
+    </attachment>
+    <attachment name="Japan5PU_MidwayandWakeBonus" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Japan 5PU Midway and Wake Bonus"/>
+    </attachment>
+    <attachment name="Japan5PU_MidwayandWakeBonusInvert" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Japan 5PU Midway and Wake Bonus"/>
+      <option name="invert" value="true"/>
+    </attachment>
+    <attachment name="AlliesMaltaSardiniaSicily" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Allies Control And Occupy Malta Sardinia Sicily"/>
+    </attachment>
+    <attachment name="AlliesMaltaCreteCyprus" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Allies Control And Occupy Crete Malta Cyprus"/>
+    </attachment>
     <attachment name="Fortifications" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="gameProperty" value="Fortifications"/>
     </attachment>
@@ -17571,7 +17673,7 @@
 <!-- This should check for all land and air unit that can aid -->
 <attachment foreach="$ParaBoost$" name="conditionAttachment_No_Allied_Help_@ParaBoost@" attachTo="Germans" javaClass="RulesAttachment" type="player">
    <option name="directPresenceTerritories" value="@ParaBoost@" count="1"/>
-   <option name="unitPresence" value="infantry:elite:artillery:SP_Artillery:SP_ArtilleryUSSR:SP_ArtilleryUSA:Waffen_ArtyAA:Waffen_ArtyNoAA:ElitePanzer:Elitearmour:armour:waffen_infantry:WaffenArty:Waffen_Oberst:guard_infantry:commando:marine:commandoA1:marineA1:German_Engineer:German_EngineerAttack:WaffenPioneerAttack:WaffenPioneer:Russian_Engineer:Japan_Engineer:USA_Engineer:UK_Engineer:Russian_EngineerAttack:Japan_EngineerAttack:USA_EngineerAttack:UK_EngineerAttack:mech_infantry:ArmoredInfantry:Panzer_Grndrs:WaffenPnzrGrndr:Eliteusa_armour:usa_armour:uk_armour:waffen_PG:waffen_PG_Active:Elitewaffen_panzer:waffen_panzer:WaffenPnzrJagerFS2:WaffenPnzrJagerFS:PanzerJagerFS:TankDestroyerFS:USATankDestroyerFS:Panzer_General:DesertGeneral:Tank_General:USA_TankGeneral:UK_TankGeneral:fighter:GfighterAF:fighterAF:usa_fighterAF:Gtactical_bomberAF:tactical_bomberAF:usa_tactical_bomberAF:GAirCommander:GAirCommanderFtr:GAirCommanderMe_262:Me_262AF:GAirCommanderTac:AirCommander:AirCommanderTac:AirCommanderFtr:LuftwaffeAce:FighterAce:FighterAceUSA:usa_fighter:tactical_bomber:usa_tactical_bomber:uk_tactical_bomber:bomber:JPNbomber:USAbomber:NavyFighter:Soviet_Commisar:Me_262:King_Tiger:Waffen_Hvy_Tank:Me_109T:german_paraBoost" count="1"/>
+   <option name="unitPresence" value="infantry:elite:artillery:SP_Artillery:SP_ArtilleryUSSR:SP_ArtilleryUSA:Waffen_ArtyAA:Waffen_ArtyNoAA:ElitePanzer:Elitearmour:armour:waffen_infantry:WaffenArty:Waffen_Oberst:guard_infantry:commando:marine:commandoA1:marineA1:German_Engineer:German_EngineerAttack:WaffenPioneerAttack:WaffenPioneer:Russian_Engineer:Japan_Engineer:USA_Engineer:UK_Engineer:Russian_EngineerAttack:Japan_EngineerAttack:USA_EngineerAttack:UK_EngineerAttack:mech_infantry:ArmoredInfantry:Panzer_Grndrs:WaffenPnzrGrndr:Eliteusa_armour:usa_armour:uk_armour:waffen_PG:waffen_PG_Active:Elitewaffen_panzer:waffen_panzer:WaffenPnzrJagerFS2:WaffenPnzrJagerFS:PanzerJagerFS:TankDestroyerFS:USATankDestroyerFS:Panzer_General:DesertGeneral:Tank_General:USA_TankGeneral:UK_TankGeneral:fighter:GfighterAF:fighterAF:usa_fighterAF:Gtactical_bomberAF:tactical_bomberAF:usa_tactical_bomberAF:GAirCommander:GAirCommanderFtr:GAirCommanderMe_262:Me_262AF:GAirCommanderTac:AirCommander:AirCommanderTac:AirCommanderFtr:LuftwaffeAce:FighterAce:FighterAceUSA:usa_fighter:tactical_bomber:usa_tactical_bomber:uk_tactical_bomber:bomber:JPNbomber:USAbomber:NavyFighter:Soviet_Commisar:Me_262:King_Tiger:Waffen_Hvy_Tank:Me_109T:german_paraBoost:German_Hvy_Bmbr:USA_Hvy_Bomber:UK_Hvy_Bomber" count="1"/>
    <option name="invert" value="true"/>
 </attachment>
 <attachment foreach="$ParaBoost$" name="conditionAttachmentRussiansParaBoost@ParaBoost@" attachTo="Russians" javaClass="RulesAttachment" type="player">
@@ -30856,6 +30958,9 @@
       </attachment>
 
       <!-- Russians Conditions -->
+      <attachment name="conditionAttachment_RussiansOwnNovosibirsk" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="directOwnershipTerritories" value="Novosibirsk" count="1"/>
+    </attachment>
     <attachment name="conditionAttachment_Russians_1_Convoy_Clear" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="enemyExclusionTerritories" value="125 Sea Zone" count="1"/>
       <option name="unitPresence" value="battleship:BB_Damaged:Heavy_BB:Hvy_BB_Dmgd:German_Heavy_BB:German_Hvy_BB_Dmgd:carrier:Hvycarrier:submarine:GermanUBoat:Type_XXI_UBoat:destroyer:Japan_destroyer:Escort:Escort_Convoy:cruiser" count="0"/>
@@ -30881,6 +30986,11 @@
     <attachment name="conditionAttachment_Russians_1_Lend_Lease" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="conditions" value="conditionAttachment_Russians_1_Lend_LeaseLMs:conditionAttachment_Russians_1_Lend_LeaseLMsChangerOR"/>
       <option name="conditionType" value="OR"/>
+    </attachment>
+    <attachment name="conditionAttachment_NoRussianUnitsInChina" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="directPresenceTerritories" value="Manchuria:Hainan:Shensi:Yunnan:Suiyuyan:Kweichow:Hunan:Hopei:Szechwan:Chahar:Anhwe:Timguska:Sikang:Tsinghai:Kansu:Shantung:Kiangsu:Kiangsi" count="1"/>
+      <option name="invert" value="true"/>
+      <option name="unitPresence" value="ANY" count="1"/>
     </attachment>
     <attachment name="conditionAttachment_Americans_have_units_in_Russia" attachTo="Americans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="directPresenceTerritories" value="Belarus:Karelia:Baltic States:Bryansk:Rostov:Nenetsia:Vyborg:Archangel:Eastern Poland:Bessarabia:Russia:Tambov:Ukraine:Western Ukraine:Vologda:Volgograd:Turkmenistan:Novgorod:Caucasus:Smolensk:Samara:Evenkiyskiy:Urals:Novosibirsk:Kazakhstan:Timguska:Sakha:Yenisey:Soviet Far East:Amur:Yakut S.S.R.:Siberia:Buryatia" count="1"/>
@@ -31476,6 +31586,10 @@
     </attachment>
     
     <!-- Japanese Conditions -->
+    <attachment name="conditionAttachmentJapanOwnsMidwayandWake" attachTo="Japanese" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="directPresenceTerritories" value="Midway:Wake Island" count="2"/>
+      <option name="unitPresence" value="infantry:artillery:armour:elite:mech_infantry:japanese_para:fighter:tactical_bomber:Japan_Engineer:Japan_EngineerAttack:JPNbomber" count="1"/>
+    </attachment>
     <attachment name="conditionAttachmentJapanHomeDefense" attachTo="Japanese" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="directPresenceTerritories" value="Japan" count="1"/>
       <option name="unitPresence" value="HomeDefense" count="1"/>
@@ -32056,6 +32170,11 @@
     <!-- Japanese Conditions New Guinea Ends -->
     
     <!-- British Conditions -->
+    <attachment name="conditionAttachmentAlliesControlAndOccupyAlliesMaltaCreteCyprus" attachTo="British" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="alliedPresenceTerritories" value="Malta:Crete:Cyprus" count="3"/>
+      <!-- any land unit includes aaGuns but does not include 'facilities' -->
+      <option name="unitPresence" value="infantry:marine:elite:artillery:mech_infantry:ArmoredInfantry:Eliteusa_armour:usa_armour:aaGun:USA_TankGeneral:USATankGeneral3:USA_DesertGeneral:USA_DesertGeneral2:USA_DesertGeneral3:USA_DesertGeneralA2D3:USA_DesertGeneralA2D4:USA_Engineer:USA_EngineerAttack:uk_armour:uk_para:commando:commandoA1:USATankDestroyer:USATankDestroyerFS:USATankDestroyerFS2:russian_para:usa_para:Russian_Engineer:UK_Engineer:Russian_EngineerAttack:UK_EngineerAttack:Army_Conscript:SP_ArtilleryUSSR:SP_ArtilleryUSA:AirCommander:FighterAceUSA:usa_fighter:uk_fighter:usa_tactical_bomber:uk_tactical_bomber:bomber:USAbomber" count="1"/>
+    </attachment>
     <attachment name="conditionAttachment_ANZAC_1_Original" attachTo="ANZAC" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="directOwnershipTerritories" value="original"/>
     </attachment>
@@ -32854,6 +32973,11 @@
       <option name="atWarPlayers" value="Japanese:Germans:Italians" count="1"/>
       <!-- any land unit includes aaGuns but does not include 'facilities' -->
       <option name="unitPresence" value="infantry:marine:elite:artillery:mech_infantry:ArmoredInfantry:Eliteusa_armour:usa_armour:aaGun:USA_TankGeneral:USATankGeneral3:USA_DesertGeneral:USA_DesertGeneral2:USA_DesertGeneral3:USA_DesertGeneralA2D3:USA_DesertGeneralA2D4:USA_Engineer:USA_EngineerAttack" count="1"/>
+    </attachment>
+    <attachment name="conditionAttachmentAlliesControlAndOccupySardiniaSicilyMalta" attachTo="Americans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="alliedPresenceTerritories" value="Sicily:Malta:Sardinia" count="3"/>
+      <!-- any land unit includes aaGuns but does not include 'facilities' -->
+      <option name="unitPresence" value="infantry:marine:elite:artillery:mech_infantry:ArmoredInfantry:Eliteusa_armour:usa_armour:aaGun:USA_TankGeneral:USATankGeneral3:USA_DesertGeneral:USA_DesertGeneral2:USA_DesertGeneral3:USA_DesertGeneralA2D3:USA_DesertGeneralA2D4:USA_Engineer:USA_EngineerAttack:uk_armour:uk_para:commando:commandoA1:USATankDestroyer:USATankDestroyerFS:USATankDestroyerFS2:russian_para:usa_para:Russian_Engineer:UK_Engineer:Russian_EngineerAttack:UK_EngineerAttack:Army_Conscript:SP_ArtilleryUSSR:SP_ArtilleryUSA:AirCommander:FighterAceUSA:usa_fighter:uk_fighter:usa_tactical_bomber:uk_tactical_bomber:bomber:USAbomber" count="1"/>
     </attachment>
     <attachment name="conditionAttachment_Americans_Major_Factory_Eastern" attachTo="Americans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="directPresenceTerritories" value="Eastern United States" count="1"/>
@@ -33872,11 +33996,19 @@
       <option name="relationship" value="Japanese:Russians:anyNeutral:2"/>
     </attachment>
     <attachment name="conditionAttachment_Russia_Not_Provoked" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
-      <option name="relationship" value="Russians:Japanese:Unprovoked:2"/>
+      <option name="relationship" value="Russians:Japanese:Unprovoked"/>
       <option name="invert" value="true"/>
+    </attachment>
+    <attachment name="conditionAttachment_Russia_Provoked" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="relationship" value="Russians:Japanese:Unprovoked"/>
+      <option name="invert" value="false"/>
     </attachment>
     <attachment name="conditionAttachment_Russia_Provoked_War_With_Japan" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="conditions" value="conditionAttachment_Russia_Not_Provoked"/>
+      <option name="atWarPlayers" value="Japanese" count="1"/>
+    </attachment>
+    <attachment name="conditionAttachment_Russia_Provoked_War_With_JapanInvert" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="conditions" value="conditionAttachment_Russia_Provoked"/>
       <option name="atWarPlayers" value="Japanese" count="1"/>
     </attachment>
     <attachment name="conditionAttachment_Americans_At_War_With_At_Least_One_Axis" attachTo="Americans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
@@ -33932,6 +34064,10 @@
     </attachment>
     <attachment name="conditionAttachmentItaliansAtWarWithGermans" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="atWarPlayers" value="Italians" count="1"/>
+    </attachment>
+    <attachment name="conditionAttachmentItaliansAtWarWithGermansInvert" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="atWarPlayers" value="Italians" count="1"/>
+      <option name="invert" value="true"/>
     </attachment>
     <attachment name="conditionAttachmentEuropeanAxisNotYetAtWarWithRussians" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="atWarPlayers" value="Germans:Italians" count="0"/>
@@ -34035,6 +34171,9 @@
     </attachment>
     <attachment name="conditionAttachment_Japanese_Not_Yet_At_War_With_Americans" attachTo="Japanese" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="relationship" value="Americans:Japanese:anyNeutral"/>
+    </attachment>
+    <attachment name="conditionAttachment_Russia_Not_Yet_At_War_With_Japanese" attachTo="Russians" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="relationship" value="Russians:Japanese:anyNeutral"/>
     </attachment>
     <attachment name="conditionAttachment_British_Not_Yet_At_War_With_Japanese" attachTo="British" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="relationship" value="British:Japanese:anyNeutral"/>
@@ -35732,6 +35871,25 @@
     </attachment>
     
     <!-- Germans Triggers -->
+    <attachment name="triggerAttachmentGermansControlAndOccupyMaltaCreteCyprus" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="GermansMaltaCreteCyprus:conditionAttachment_GermansControlMaltaCreteCyprus:conditionAttachment_GermansMaltaCreteCyprusUnitPresence"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="5"/>
+    </attachment>
+    <attachment name="triggerAttachmentGermansControlAndOccupyMaltaCreteCyprus_ItalyGets2PUs" attachTo="Italians" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="GermansMaltaCreteCyprus:conditionAttachment_GermansControlMaltaCreteCyprus:conditionAttachment_GermansMaltaCreteCyprusUnitPresence:conditionAttachmentItaliansAtWarWithGermansInvert"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="2"/>
+    </attachment>
+    <attachment name="triggerAttachmentGermansControlAndOccupyMaltaCreteCyprusAndAtWarWithItaly" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="GermansMaltaCreteCyprus:conditionAttachment_GermansControlMaltaCreteCyprus:conditionAttachment_GermansMaltaCreteCyprusUnitPresence:conditionAttachmentItaliansAtWarWithGermans"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="2"/>
+    </attachment>
+
     <attachment name="triggerAttachment_Germans_4_Presence_In_Egypt" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
       <option name="trigger" value="conditionAttachment_Germans_4_unit_presence"/>
       <option name="resource" value="PUs"/>
@@ -37189,74 +37347,74 @@
 
     <!-- Germans Atomic Bomb Triggers --> 
     <attachment name="triggerAttachmentAtomicBombLevel1G" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn7OrHigher"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn1OrHigher"/>
       <option name="productionRule" value="productionGermans:buyAtomicLevel1"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicLevel1NotificationG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn7"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn1"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
       <option name="notification" value="AtomicBombG"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel1NoBuyG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn8OrHigher:conditionAttachmentAtomicLevel2BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn2OrHigher:conditionAttachmentAtomicLevel2BuyG"/>
       <option name="productionRule" value="productionGermans:-buyAtomicLevel1"/>
       <option name="uses" value="99"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel2G" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn8OrHigher:conditionAttachmentAtomicLevel2BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn2OrHigher:conditionAttachmentAtomicLevel2BuyG"/>
       <option name="productionRule" value="productionGermans:buyAtomicLevel2"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel2NoBuyG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn9OrHigher:conditionAttachmentAtomicLevel2BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn3OrHigher:conditionAttachmentAtomicLevel3BuyG"/>
       <option name="productionRule" value="productionGermans:-buyAtomicLevel2"/>
       <option name="uses" value="99"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel3G" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn9OrHigher:conditionAttachmentAtomicLevel3BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn3OrHigher:conditionAttachmentAtomicLevel3BuyG"/>
       <option name="productionRule" value="productionGermans:buyAtomicLevel3"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel3NoBuyG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn10OrHigher:conditionAttachmentAtomicLevel3BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn4OrHigher:conditionAttachmentAtomicLevel4BuyG"/>
       <option name="productionRule" value="productionGermans:-buyAtomicLevel3"/>
       <option name="uses" value="99"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel4G" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn10OrHigher:conditionAttachmentAtomicLevel4BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn4OrHigher:conditionAttachmentAtomicLevel4BuyG"/>
       <option name="productionRule" value="productionGermans:buyAtomicLevel4"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel4NoBuyG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn11OrHigher:conditionAttachmentAtomicLevel4BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn5OrHigher:conditionAttachmentAtomicLevel5BuyG"/>
       <option name="productionRule" value="productionGermans:-buyAtomicLevel4"/>
       <option name="uses" value="99"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel5G" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn11OrHigher:conditionAttachmentAtomicLevel5BuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn5OrHigher:conditionAttachmentAtomicLevel5BuyG"/>
       <option name="productionRule" value="productionGermans:buyAtomicLevel5"/>
       <option name="productionRule" value="productionGermans:buyABomb"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombLevel5NoBuyG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn12OrHigher:conditionAttachmentABombBuyG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn6OrHigher:conditionAttachmentABombBuyG"/>
       <option name="productionRule" value="productionGermans:-buyAtomicLevel5"/>
       <option name="uses" value="99"/>
       <option name="when" value="before:germansPurchase"/>
     </attachment>
     <attachment name="triggerAttachmentAtomicBombProductionPlaceG" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
-      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn11OrHigher:conditionAttachmentAtomicProductionFacilityPlaceG"/>
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:AtomicBomb:BasicEXPInvert:EXP43Invert:conditionAttachmentTurn5OrHigher:conditionAttachmentAtomicProductionFacilityPlaceG"/>
       <option name="placement" value="Germany:AtomicProductionFacility" count="1"/>
       <option name="removeUnits" value="Germany:AtomicLevel5" count="1"/>
       <option name="uses" value="1"/>
@@ -46897,6 +47055,12 @@
     </attachment>
     
     <!-- Russians Triggers -->
+    <attachment name="triggerAttachmentSoviets5PU_NovosibirskBonus" attachTo="Russians" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="Soviets5PU_NovosibirskBonus:conditionAttachment_RussiansOwnNovosibirsk:conditionAttachment_NoRussianUnitsInChina:conditionAttachment_Russia_Provoked_War_With_Japan"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="5"/>
+    </attachment>
     <attachment name="triggerAttachment_Russians_1_Lend_Lease" attachTo="Russians" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
       <option name="conditions" value="conditionAttachment_Russians_1_Lend_Lease:conditionAttachment_Americans_have_units_in_Russia:conditionAttachment_British_have_units_in_Russia:conditionAttachment_ANZAC_have_units_in_Russia:conditionAttachment_French_have_units_in_Russia"/>
       <option name="resource" value="PUs"/>
@@ -48209,6 +48373,13 @@
       <option name="when" value="before:japaneseEndTurn"/>
       <option name="notification" value="JPNPacificFleet8"/>
     </attachment>
+
+    <attachment name="triggerAttachmentJapan5PU_MidwayandWakeBonus" attachTo="Japanese" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="Japan5PU_MidwayandWakeBonus:conditionAttachmentJapanOwnsMidwayandWake"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="5"/>
+    </attachment>
     
     <!-- JapaneseTotalWarInf -->
     <attachment name="triggerAttachment_JapaneseTotalWarInf" attachTo="Japanese" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
@@ -49139,6 +49310,13 @@
     <!-- Japanese Triggers New Guinea Ends -->
     
     <!-- British Triggers -->
+    <attachment name="triggerAttachmentAlliesControlAndOccupyMaltaCreteCyprus" attachTo="British" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="AlliesMaltaCreteCyprus:conditionAttachmentAlliesControlAndOccupyAlliesMaltaCreteCyprus"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="5"/>
+   </attachment>
+   
     <attachment name="triggerAttachment_British_Naval_Upgrade" attachTo="British" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
       <option name="conditions" value="conditionAttachment_British_Naval_Upgrade"/>
       <option name="productionRule" value="productionBritish:-buyTransport"/>
@@ -50265,6 +50443,12 @@
       <option name="when" value="after:anzacBattle"/>
     </attachment>
     <!-- Americans Triggers -->
+    <attachment name="triggerAttachmentAlliesControlAndOccupyMaltaSardiniaSicily" attachTo="Americans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="trigger" value="AlliesMaltaSardiniaSicily:conditionAttachmentAlliesControlAndOccupySardiniaSicilyMalta"/>
+      <option name="conditionType" value="AND"/>
+      <option name="resource" value="PUs"/>
+      <option name="resourceCount" value="5"/>
+    </attachment>
     <attachment name="triggerAttachment_Americans_5_Presence_In_France" attachTo="Americans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
       <option name="trigger" value="conditionAttachment_Americans_5_unit_presence"/>
       <option name="resource" value="PUs"/>
@@ -55465,7 +55649,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_Japanese" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="EXP43Invert:conditionAttachmentTurn3OrHigherInvert:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55473,7 +55657,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn3" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn3:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55483,7 +55667,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn4" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn4:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55493,7 +55677,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn5" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn5:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55503,7 +55687,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn6" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn6:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55513,7 +55697,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn7" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn7:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55523,7 +55707,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn7EXP43" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="EXP43:conditionAttachmentTurn1:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55533,7 +55717,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn8" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn8:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55543,7 +55727,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn8EXP43" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="EXP43:conditionAttachmentTurn2:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55553,7 +55737,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn9" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn9:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55563,7 +55747,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn9EXP43" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="EXP43:conditionAttachmentTurn3:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55573,7 +55757,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn10" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:EXP43Invert:conditionAttachmentTurn10:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55583,7 +55767,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn10EXP43" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="EXP43:conditionAttachmentTurn4:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55593,7 +55777,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn11" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="BasicEXPInvert:conditionAttachmentTurn11OrHigher:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55601,7 +55785,7 @@
     </attachment>
     <attachment name="politicalActionAttachment_Russians_To_War_With_JapaneseTurn5EXP43" attachTo="Russians" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="EXP43:BasicEXPInvert:conditionAttachmentTurn5OrHigher:conditionAttachmentPacificAxisNotYetAtWarWithRussians"/>
-      <option name="relationshipChange" value="Japanese:Russians:War"/>
+      <option name="relationshipChange" value="Japanese:Russians:Unprovoked"/>
       <option name="relationshipChange" value="Russians:Chinese:Allied"/>
       <option name="relationshipChange" value="Russians:ANZAC:Allied"/>
       <option name="relationshipChange" value="Russians:Dutch:Friendly"/>
@@ -55684,6 +55868,7 @@
       <option name="relationshipChange" value="Russians:Neutral_True:War"/>
       <option name="text" value="Russians_War_Neutral_True"/>
     </attachment>
+    
     <attachment name="politicalActionAttachment_British_To_War_With_Japanese" attachTo="British" javaClass="games.strategy.triplea.attachments.PoliticalActionAttachment" type="player">
       <option name="conditions" value="conditionAttachment_British_Not_Yet_At_War_With_Japanese"/>
       <option name="relationshipChange" value="Japanese:British:Unprovoked"/>
@@ -57224,6 +57409,21 @@
       <boolean/>
       </property>
       <property name="Total Victory" value="true" editable="true">
+      <boolean/>
+      </property>
+      <property name="Germans Control And Occupy Malta Crete Cyprus" value="true" editable="true">
+      <boolean/>
+      </property>
+      <property name="Soviets 5PU Novosibirsk Bonus" value="true" editable="true">
+      <boolean/>
+      </property>
+      <property name="Japan 5PU Midway and Wake Bonus" value="true" editable="true">
+      <boolean/>
+      </property>
+      <property name="Allies Control And Occupy Malta Sardinia Sicily" value="true" editable="true">
+      <boolean/>
+      </property>
+      <property name="Allies Control And Occupy Crete Malta Cyprus" value="true" editable="true">
       <boolean/>
       </property>
       <property name="Landmines" value="true" editable="true">
