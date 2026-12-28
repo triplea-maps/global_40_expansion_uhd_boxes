@@ -1279,7 +1279,7 @@ You will need to fight the battle in edit if the NC TF is at risk of being disba
 https://www.axisandallies.org/forums/assets/uploads/files/1773854024256-36.g40-atomic-bomb-expansion.pdf<br><br>
 Rules are Player Enforced. This includes movement and Air Base, Hvy Bomber requirements. Damage is also done via edit and combat must be fought in edit to enforce the defend at 1 first round of battle.<br><br>
 Use edit to inflict the required Infrastructure/Facilities damage.<br><br>When attacking triplea will ask you if you want to continue. Reply yes.<br><br>
-<b>UPDATE</b> Bombing works correctly now. Triplea will allow you to purchase the next level Research Level even if previous ones are damaged. Player Enforced not to.<br><br>
+<b>UPDATE</b> Bombing works correctly now for Atomic Research Centers. You still need to edit the A-Bomb damage to Facilities. Triplea will allow you to purchase the next level Research Level even if previous ones are damaged. Player Enforced not to.<br><br>
 Currently Moscow, London and Eastern US, as well as Tokyo, Berlin and W Germany are the only Territories where Mushroom clouds will appear. They are for visual purposes only.<br><br>
 <b>39. Total Victory</b><br><br>
 Rules are Player Enforced.<br><br>
@@ -1294,6 +1294,15 @@ Adds<br>
 "Allies Control And Occupy Crete Malta Cyprus"<br><br>
 Explained in detail here <br><br>
 https://www.axisandallies.org/forums/assets/uploads/files/1796812772078-27.national-objective-amp-bonus-expansion.pdf<br><br>
+On by default in Game Options.<br><br>
+<b>41. Troop Carrier</b><br><br>
+<img src="GTroopCarrier.png"/><br>
+<br>
+Adds<br>
+Troop Carriers for the 5 Major Powers<br><br>
+Player Enforced to only move 1 Landmine or Infantry per Troop Carrier. Use Edit to delete after transporting.<br><br>
+Explained in detail here <br><br>
+https://www.axisandallies.org/forums/assets/uploads/files/1797179994230-26.g40-troop-carrier-unit.pdf<br><br>
 On by default in Game Options.<br><br>
 <b>Unofficial SBR Option</b><br>
 <br>
@@ -1391,10 +1400,16 @@ Thanks to General Zod, wc_sumpton, hepps, redrum, The Dog and others for xml hel
 <br>
 Change Log UHD Boxes:
 <br>
+<br>Version 2.66<br> 12/27/26 
+<br>
+Add Troop Carrier.
+<br>
 <br>Version 2.65<br> 12/26/26 
 <br>
-Add Bonus Objectives. <br>
+Add Bonus Objectives.
+<br>
 Fix Atomic Research Centers Bombing and Repairing.
+<br>
 <br>Version 2.64<br> 11/14/26 
 <br>
 Fix Undrg Factorys Not Repairing Damage. <br>
