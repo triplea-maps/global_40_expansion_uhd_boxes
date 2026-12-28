@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <!DOCTYPE game SYSTEM "game.dtd">
 <game>
-  <info name="Global 40 Expansion UHD Boxes" version="2.65"/>
+  <info name="Global 40 Expansion UHD Boxes" version="2.66"/>
   <loader javaClass="games.strategy.triplea.TripleA"/>
   <triplea minimumVersion="1.8"/>
   <diceSides value="6"/>
@@ -2132,6 +2132,11 @@
     <unit name="JNC_Damaged"/>
     <unit name="JNC1_Damaged"/>
     <unit name="JNC2_Damaged"/>
+    <unit name="GTroopCarrier"/>
+    <unit name="USSRTroopCarrier"/>
+    <unit name="JPNTroopCarrier"/>
+    <unit name="USTroopCarrier"/>
+    <unit name="UKTroopCarrier"/>
   </unitList>
   <relationshipTypes>
     <relationshipType name="Allied"/>
@@ -4007,6 +4012,26 @@
       <productionRule name="buyNuke">
       <cost resource="PUs" quantity="5"/>
       <result resourceOrUnit="Nuke" quantity="1"/>
+      </productionRule>
+      <productionRule name="buyGTroopCarrier">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="GTroopCarrier" quantity="1"/>
+      </productionRule>
+      <productionRule name="buyUSSRTroopCarrier">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="USSRTroopCarrier" quantity="1"/>
+      </productionRule>
+      <productionRule name="buyJPNTroopCarrier">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="JPNTroopCarrier" quantity="1"/>
+      </productionRule>
+      <productionRule name="buyUSTroopCarrier">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="USTroopCarrier" quantity="1"/>
+      </productionRule>
+      <productionRule name="buyUKTroopCarrier">
+      <cost resource="PUs" quantity="1"/>
+      <result resourceOrUnit="UKTroopCarrier" quantity="1"/>
     </productionRule>
     <!-- Advanced Industrial Production -->
     <!--<productionRule name="buyInfantryIndustrialTechnology">
@@ -12144,7 +12169,101 @@
       <option name="createsResourcesList" value="0:PUs"/>
       <option name="canBeGivenByTerritoryTo" value="Americans:French:British:ANZAC:Chinese:Russians:Germans:Italians:Japanese:Neutral_True"/>
     </attachment>
-    
+    <!-- GTroopCarrier -->
+    <attachment name="unitAttachment" attachTo="GTroopCarrier" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="99"/>
+      <option name="canNotMoveDuringCombatMove" value="true"/>
+      <option name="isLandTransportable" value="true"/>
+      <option name="isLandTransport" value="true"/>
+      <option name="transportCapacity" value="2"/>
+      <option name="attack" value="0"/>
+      <option name="defense" value="0"/>
+      <option name="transportCost" value="2"/>
+      <option name="isAirTransportable" value="true"/>
+      <option name="maxBuiltPerPlayer" value="3"/>
+      <option name="isConstruction" value="true"/>
+      <option name="constructionType" value="TroopCarrier"/>
+      <option name="constructionsPerTerrPerTypePerTurn" value="3"/>
+      <option name="maxConstructionsPerTypePerTerr" value="3"/>
+      <option name="unitPlacementOnlyAllowedIn" value="Germany:Russia:Japan:Eastern United States:United Kingdom"/>
+      <option name="canBeGivenByTerritoryTo" value="Americans:French:British:ANZAC:Chinese:Russians:Germans:Italians:Japanese"/>
+    </attachment>
+    <!-- USSRTroopCarrier -->
+    <attachment name="unitAttachment" attachTo="USSRTroopCarrier" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="99"/>
+      <option name="canNotMoveDuringCombatMove" value="true"/>
+      <option name="isLandTransportable" value="true"/>
+      <option name="isLandTransport" value="true"/>
+      <option name="transportCapacity" value="2"/>
+      <option name="attack" value="0"/>
+      <option name="defense" value="0"/>
+      <option name="transportCost" value="2"/>
+      <option name="isAirTransportable" value="true"/>
+      <option name="maxBuiltPerPlayer" value="3"/>
+      <option name="isConstruction" value="true"/>
+      <option name="constructionType" value="TroopCarrier"/>
+      <option name="constructionsPerTerrPerTypePerTurn" value="3"/>
+      <option name="maxConstructionsPerTypePerTerr" value="3"/>
+      <option name="unitPlacementOnlyAllowedIn" value="Germany:Russia:Japan:Eastern United States:United Kingdom"/>
+      <option name="canBeGivenByTerritoryTo" value="Americans:French:British:ANZAC:Chinese:Russians:Germans:Italians:Japanese"/>
+    </attachment>
+    <!-- JPNTroopCarrier -->
+    <attachment name="unitAttachment" attachTo="JPNTroopCarrier" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="99"/>
+      <option name="canNotMoveDuringCombatMove" value="true"/>
+      <option name="isLandTransportable" value="true"/>
+      <option name="isLandTransport" value="true"/>
+      <option name="transportCapacity" value="2"/>
+      <option name="attack" value="0"/>
+      <option name="defense" value="0"/>
+      <option name="transportCost" value="2"/>
+      <option name="isAirTransportable" value="true"/>
+      <option name="maxBuiltPerPlayer" value="3"/>
+      <option name="isConstruction" value="true"/>
+      <option name="constructionType" value="TroopCarrier"/>
+      <option name="constructionsPerTerrPerTypePerTurn" value="3"/>
+      <option name="maxConstructionsPerTypePerTerr" value="3"/>
+      <option name="unitPlacementOnlyAllowedIn" value="Germany:Russia:Japan:Eastern United States:United Kingdom"/>
+      <option name="canBeGivenByTerritoryTo" value="Americans:French:British:ANZAC:Chinese:Russians:Germans:Italians:Japanese"/>
+    </attachment>
+    <!-- USTroopCarrier -->
+    <attachment name="unitAttachment" attachTo="USTroopCarrier" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="99"/>
+      <option name="canNotMoveDuringCombatMove" value="true"/>
+      <option name="isLandTransportable" value="true"/>
+      <option name="isLandTransport" value="true"/>
+      <option name="transportCapacity" value="2"/>
+      <option name="attack" value="0"/>
+      <option name="defense" value="0"/>
+      <option name="transportCost" value="2"/>
+      <option name="isAirTransportable" value="true"/>
+      <option name="maxBuiltPerPlayer" value="3"/>
+      <option name="isConstruction" value="true"/>
+      <option name="constructionType" value="TroopCarrier"/>
+      <option name="constructionsPerTerrPerTypePerTurn" value="3"/>
+      <option name="maxConstructionsPerTypePerTerr" value="3"/>
+      <option name="unitPlacementOnlyAllowedIn" value="Germany:Russia:Japan:Eastern United States:United Kingdom"/>
+      <option name="canBeGivenByTerritoryTo" value="Americans:French:British:ANZAC:Chinese:Russians:Germans:Italians:Japanese"/>
+    </attachment>
+    <!-- UKTroopCarrier -->
+    <attachment name="unitAttachment" attachTo="UKTroopCarrier" javaClass="games.strategy.triplea.attachments.UnitAttachment" type="unitType">
+      <option name="movement" value="99"/>
+      <option name="canNotMoveDuringCombatMove" value="true"/>
+      <option name="isLandTransportable" value="true"/>
+      <option name="isLandTransport" value="true"/>
+      <option name="transportCapacity" value="2"/>
+      <option name="attack" value="0"/>
+      <option name="defense" value="0"/>
+      <option name="transportCost" value="2"/>
+      <option name="isAirTransportable" value="true"/>
+      <option name="maxBuiltPerPlayer" value="3"/>
+      <option name="isConstruction" value="true"/>
+      <option name="constructionType" value="TroopCarrier"/>
+      <option name="constructionsPerTerrPerTypePerTurn" value="3"/>
+      <option name="maxConstructionsPerTypePerTerr" value="3"/>
+      <option name="unitPlacementOnlyAllowedIn" value="Germany:Russia:Japan:Eastern United States:United Kingdom"/>
+      <option name="canBeGivenByTerritoryTo" value="Americans:French:British:ANZAC:Chinese:Russians:Germans:Italians:Japanese"/>
+    </attachment>
     <!-- Territory Attachments -->
     <!-- P40 -->
     <attachment name="territoryAttachment" attachTo="Caroline Islands" javaClass="games.strategy.triplea.attachments.TerritoryAttachment" type="territory">
@@ -17433,6 +17552,13 @@
     </attachment>
     <attachment name="AtomicBomb" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="gameProperty" value="Atomic Bomb"/>
+    </attachment>
+    <attachment name="AtomicBombInvert" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Atomic Bomb"/>
+      <option name="invert" value="true"/>
+    </attachment>
+    <attachment name="TroopCarrier" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
+      <option name="gameProperty" value="Troop Carrier"/>
     </attachment>
     <attachment name="AtomicBombInvert" attachTo="Germans" javaClass="games.strategy.triplea.attachments.RulesAttachment" type="player">
       <option name="gameProperty" value="Atomic Bomb"/>
@@ -34879,6 +35005,16 @@
       <option name="placement" value="Early 1942:SP_Artillery" count="1"/>
       <option name="when" value="before:changerCombatMove"/>
     </attachment>
+    <attachment name="triggerAttachmenEarly1941RedTroopCarrier" attachTo="Changer" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:EXP43Invert:conditionAttachmentTurn1:TroopCarrier"/>
+      <option name="placement" value="Early 1941:GTroopCarrier" count="1"/>
+      <option name="when" value="before:changerCombatMove"/>
+    </attachment>
+    <attachment name="triggerAttachmenEarly1941RedTroopCarrier43" attachTo="Changer" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="TournamentRules1stAnd2ndInvert:EXP43:conditionAttachmentTurn1:TroopCarrier"/>
+      <option name="placement" value="Early 1941:GTroopCarrier" count="1"/>
+      <option name="when" value="before:changerCombatMove"/>
+    </attachment>
     <attachment name="triggerAttachmenEarly1942RedAtomicBomb" attachTo="Changer" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
       <option name="conditions" value="TournamentRules1stAnd2ndInvert:EXP43Invert:conditionAttachmentTurn1:AtomicBomb"/>
       <option name="placement" value="Early 1942:ABomb" count="1"/>
@@ -35954,6 +36090,17 @@
       <option name="productionRule" value="productionGermans:buyTakeOverSpain"/>
       <option name="uses" value="1"/>
       <option name="when" value="before:germansPurchase"/>
+    </attachment>
+    <attachment name="triggerAttachment_BuyTroopCarrier" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
+      <option name="conditions" value="TroopCarrier:conditionAttachmentTurn3OrHigher"/>
+      <option name="productionRule" value="productionGermans:buyGTroopCarrier"/>
+      <option name="productionRule" value="productionRussians:buyUSSRTroopCarrier"/>
+      <option name="productionRule" value="productionJapanese:buyJPNTroopCarrier"/>
+      <option name="productionRule" value="productionAmericans:buyUSTroopCarrier"/>
+      <option name="productionRule" value="productionBritish:buyUKTroopCarrier"/>
+      <option name="uses" value="1"/>
+      <option name="when" value="before:germansPurchase"/>
+      <option name="notification" value="TroopCarrier"/>
     </attachment>
     <attachment name="triggerAttachment_BuyLMs" attachTo="Germans" javaClass="games.strategy.triplea.attachments.TriggerAttachment" type="player">
       <option name="conditions" value="Landmines"/>
@@ -57424,6 +57571,9 @@
       <boolean/>
       </property>
       <property name="Allies Control And Occupy Crete Malta Cyprus" value="true" editable="true">
+      <boolean/>
+      </property>
+      <property name="Troop Carrier" value="true" editable="true">
       <boolean/>
       </property>
       <property name="Landmines" value="true" editable="true">
